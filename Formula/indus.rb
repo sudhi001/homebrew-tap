@@ -1,8 +1,8 @@
 class Indus < Formula
   desc "Scriptable client for the Indus Appstore (PhonePe) developer API"
   homepage "https://github.com/sudhi001/indus"
-  url "https://github.com/sudhi001/indus/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "93ba94ef2385148b4c3a7b7e241a699907ecb2c01c3323f453f77cdca9fb13af"
+  url "https://github.com/sudhi001/indus/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "9e2429310a65360ae49ce73d986319fd523a91067b04d6557bafc57e7f2f0c6d"
   license "MIT"
   head "https://github.com/sudhi001/indus.git", branch: "main"
 
